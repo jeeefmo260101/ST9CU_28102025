@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul Pengelolaan ASN (Sesi 8)</title>
+    <!-- Load Tailwind CSS untuk styling utilitas -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons untuk gaya visual yang bersih -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Mengatur font agar terlihat lebih profesional dan modern */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Latar belakang abu-abu muda */
+        }
+        /* Warna BPS yang khas */
+        .bps-blue-dark {
+            background-color: #004e92;
+        }
+        .bps-blue-light {
+            color: #007bff;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(0, 78, 146, 0.15); /* Shadow berbasis warna BPS */
+        }
+        .icon-box {
+            /* Gradien cerah baru (Merah Muda ke Fuschia) untuk menarik perhatian */
+            background: linear-gradient(135deg, #f472b6 0%, #d946ef 100%); 
+            padding: 1rem;
+            border-radius: 9999px;
+            display: inline-flex;
+            align-items: center; 
+            justify-content: center; 
+            box-shadow: 0 4px 15px rgba(217, 70, 239, 0.5);
+            width: 4rem;
+            height: 4rem;
+        }
+        /* Responsive padding untuk konten */
+        .content-section {
+            padding: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .content-section {
+                padding: 2.5rem;
+            }
+        }
+        /* Gaya baru untuk poin-poin penting */
+        .key-point {
+            background-color: #ffffff;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .key-point:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        .alert-info {
+            background-color: #fce7f6; /* Ungu/Pink muda sangat pucat */
+            color: #831843; /* Merah tua */
+            border-left: 4px solid #db2777; /* Pink cerah */
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-4 md:p-8">
+
+    <!-- Kontainer Utama Presentasi (Selalu Responsif dan Terpusat) -->
+    <div class="w-full max-w-4xl bg-white rounded-xl card-shadow overflow-hidden mb-8">
+
+        <!-- Header: Warna BPS dan Judul -->
+        <header class="bps-blue-dark text-white p-6 md:p-8 rounded-t-xl">
+            <h1 class="text-3xl md:text-4xl font-extrabold mb-1">
+                ⚖️ Modul Pengelolaan ASN
+            </h1>
+            <p class="text-lg font-light opacity-90">
+                Fokus Manajemen Talenta, Cuti Luar Negeri, & Re-entry | BPS Provinsi Sumatera Utara
+            </p>
+        </header>
+
+        <!-- Bagian Konten 1: Manajemen Talenta (Keputusan Kepala BKN No. 411/2025) -->
+        <section class="content-section border-b border-gray-100">
+            <div class="flex items-start mb-6">
+                <div class="icon-box mr-4 flex-shrink-0">
+                    <i data-lucide="award" class="w-8 h-8 text-white"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800 mt-1">1. Bobot Kinerja Talenta</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Poin Kunci 1: Bobot Penilaian Kinerja Utama -->
+                <div class="key-point p-4 bg-fuchsia-50 border-l-4 border-fuchsia-500">
+                    <h3 class="text-xl font-semibold text-fuchsia-700 flex items-center mb-1">
+                        <i data-lucide="percent" class="w-5 h-5 mr-2"></i> Bobot Kinerja Utama (Penilaian Kinerja)
+                    </h3>
+                    <p class="text-gray-700 font-bold text-lg">
+                        Bobot penilaian untuk Kinerja Utama dalam Manajemen Talenta adalah **60%**.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Konten 2: Tugas Belajar & Re-entry (Peraturan BPS No. 1/2025) -->
+        <section class="content-section border-b border-gray-100">
+            <div class="flex items-start mb-6">
+                <div class="icon-box mr-4 flex-shrink-0">
+                    <i data-lucide="graduation-cap" class="w-8 h-8 text-white"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800 mt-1">2. Re-entry Program Tugas Belajar</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Poin Kunci 2: Status Re-entry -->
+                <div class="key-point p-4 bg-pink-50 border-l-4 border-pink-500">
+                    <h3 class="text-xl font-semibold text-pink-700 flex items-center mb-1">
+                        <i data-lucide="rotate-ccw" class="w-5 h-5 mr-2"></i> Peserta yang Tidak Diikutkan Re-entry
+                    </h3>
+                    <p class="text-gray-700 font-bold text-lg">
+                        PNS Selesai Tugas Belajar Dibiayai Tidak Diberhentikan dan Tugas Belajar Mandiri Tidak Diberhentikan **Tidak diikutkan** dalam program re-entry.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Konten 3: Cuti di Luar Negeri & Cuti Sakit (Peraturan BKN No. 7/2021) -->
+        <section class="content-section">
+            <div class="flex items-start mb-6">
+                <div class="icon-box mr-4 flex-shrink-0">
+                    <i data-lucide="plane" class="w-8 h-8 text-white"></i>
+                </div>
+                <h2 class="2xl font-bold text-gray-800 mt-1">3. Kewenangan Cuti & Cuti Sakit</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 gap-4">
+                <!-- Poin Kunci 3: Pemberi Cuti di Luar Negeri -->
+                <div class="key-point p-4 bg-violet-50 border-l-4 border-violet-500">
+                    <h3 class="text-xl font-semibold text-violet-700 flex items-center mb-1">
+                        <i data-lucide="globe" class="w-5 h-5 mr-2"></i> Pemberian Cuti di Luar Negeri
+                    </h3>
+                    <p class="text-gray-700">
+                        Cuti yang dijalankan di luar negeri (cuti tahunan, besar, sakit, melahirkan, alasan penting) hanya dapat diberikan oleh **PPK** (Pejabat Pembina Kepegawaian).
+                    </p>
+                </div>
+
+                <!-- Poin Kunci 4: Pemberi Kuasa Cuti di Luar Negeri -->
+                <div class="key-point p-4 bg-purple-50 border-l-4 border-purple-500">
+                    <h3 class="text-xl font-semibold text-purple-700 flex items-center mb-1">
+                        <i data-lucide="user-plus" class="w-5 h-5 mr-2"></i> Kuasa Cuti Luar Negeri
+                    </h3>
+                    <p class="text-gray-700">
+                        Yang dapat memberikan kuasa kepada pejabat lain untuk memberikan cuti di luar negeri adalah **PPK**.
+                    </p>
+                </div>
+
+                <!-- Poin Kunci 5: Konsekuensi Cuti Sakit Berkepanjangan -->
+                <div class="key-point p-4 bg-red-100 border-l-4 border-red-500">
+                    <h3 class="text-xl font-semibold text-red-700 flex items-center mb-1">
+                        <i data-lucide="shield-off" class="w-5 h-5 mr-2"></i> PNS Belum Sembuh Total
+                    </h3>
+                    <p class="text-gray-700 font-bold text-lg">
+                        Apabila berdasarkan hasil pengujian kesehatan, PNS belum sembuh dari penyakitnya, PNS yang bersangkutan akan **Diberhentikan dengan hormat dari jabatannya**.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Catatan Penting -->
+            <div class="mt-6 alert-info flex items-start">
+                <i data-lucide="info" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+                <p class="text-sm">
+                    **Penting:** Bobot Kinerja Utama sangat signifikan (60%) dalam Manajemen Talenta. Pastikan proses pemberian cuti luar negeri hanya dilakukan oleh PPK atau pejabat yang mendapat kuasa resmi dari PPK.
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer yang Diperbarui -->
+        <footer class="text-center p-4 border-t border-gray-200 text-sm text-gray-500 bg-gray-50 rounded-b-xl">
+            <p>Pahami Regulasi, Tingkatkan Kompetensi. &copy; 2025 Tim Pengembangan Kompetensi BPS Provinsi Sumatera Utara</p>
+        </footer>
+
+    </div>
+
+    <!-- Script untuk inisialisasi ikon Lucide -->
+    <script>
+        // Memastikan ikon Lucide dirender setelah DOM dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof lucide !== 'undefined' && lucide.createIcons) {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
